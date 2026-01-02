@@ -12,13 +12,15 @@ class MyHomePage extends StatefulWidget {
   // used by the build method of the State. Fields in a Widget subclass are
   // always marked "final".
 
-  final String title;
+  final String title; // MyApp(위젯 트리 부모)이 준 제목을 받는다.
 
   @override
   State<MyHomePage> createState() => _MyHomePageState();
 }
 
 class _MyHomePageState extends State<MyHomePage> {
+  // MyHomePage 가 widget 변수로 제공된다.
+
   int _counter = 0;
 
   void _incrementCounter() {
@@ -69,7 +71,8 @@ class _MyHomePageState extends State<MyHomePage> {
           // wireframe for each widget.
           mainAxisAlignment: .center,
           children: [
-            const Text('You have pushed the button this many times:'),
+            // const Text('You have pushed the button this many times:'),
+            const Text('Test'),
             Text(
               '$_counter',
               style: Theme.of(context).textTheme.headlineMedium,

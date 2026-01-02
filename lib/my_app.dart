@@ -25,9 +25,13 @@ class MyApp extends StatelessWidget {
         //
         // This works for code too, not just values: Most code changes can be
         // tested with just a hot reload.
-        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
+        // 전체 앱에 Font Family 설정
+        fontFamily: 'noto_sans',
+        colorScheme: .fromSeed(
+          seedColor: const Color.fromARGB(255, 248, 192, 87),
+        ),
       ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+      home: const MyHomePage(title: 'Flutter Demo Home Page 👍'),
     );
   }
 }
