@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:study_wally/pages/my_home_page.dart';
+import 'package:study_wally/pages/study_welcome_wally.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -31,7 +31,8 @@ class MyApp extends StatelessWidget {
           seedColor: const Color.fromARGB(255, 248, 192, 87),
         ),
       ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page 👍'),
+      // home: const MyHomePage(title: 'Flutter Demo Home Page 👍'),
+      home: const StudyWelcomeWally(title: '우리 동네 이웃 월리, 내 반려동물의 친구가 되다.'),
     );
   }
 }
