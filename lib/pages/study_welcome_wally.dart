@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
-import 'dart:async'; // Timer, Stream, Completer 같은 비동기 유틸리티 클래스들 사용 가능
+import 'dart:async';
+
+import 'package:study_wally/pages/signup_agree.dart'; // Timer, Stream, Completer 같은 비동기 유틸리티 클래스들 사용 가능
 
 class StudyWelcomeWally extends StatefulWidget {
   final String title;
@@ -205,7 +207,14 @@ class _StudyWelcomeWallyState extends State<StudyWelcomeWally>
                       width: double.infinity,
                       height: 52,
                       child: ElevatedButton(
-                        onPressed: () {},
+                        onPressed: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => SignupAgree(title: '회원 가입'),
+                            ),
+                          );
+                        },
                         style: ElevatedButton.styleFrom(
                           backgroundColor: const Color(0xFFFFE812),
                           shape: RoundedRectangleBorder(
@@ -236,7 +245,14 @@ class _StudyWelcomeWallyState extends State<StudyWelcomeWally>
                       width: double.infinity,
                       height: 52,
                       child: OutlinedButton(
-                        onPressed: () {},
+                        onPressed: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => SignupAgree(title: '회원 가입'),
+                            ),
+                          );
+                        },
                         style: OutlinedButton.styleFrom(
                           side: const BorderSide(color: Colors.grey),
                           shape: RoundedRectangleBorder(
@@ -265,7 +281,14 @@ class _StudyWelcomeWallyState extends State<StudyWelcomeWally>
                       width: double.infinity,
                       height: 52,
                       child: ElevatedButton(
-                        onPressed: () {},
+                        onPressed: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => SignupAgree(title: '회원 가입'),
+                            ),
+                          );
+                        },
                         style: ElevatedButton.styleFrom(
                           backgroundColor: Colors.black,
                           shape: RoundedRectangleBorder(
