@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:study_wally/pages/upload_profile_page.dart';
 
 class AgeVerificationPage extends StatefulWidget {
   final String title;
@@ -69,7 +70,14 @@ class _AgeVerificationPage extends State<AgeVerificationPage> {
               SizedBox(height: 60),
               Center(
                 child: ElevatedButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => UploadProfilePage(title: '회원 가입'),
+                      ),
+                    );
+                  },
                   style: ElevatedButton.styleFrom(
                     backgroundColor: const Color.fromARGB(255, 70, 184, 136),
                     padding: EdgeInsets.symmetric(horizontal: 70, vertical: 20),
